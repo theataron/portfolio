@@ -40,7 +40,18 @@ The four original Instagram downloads in `assets/work` with long numeric filenam
 
 ## Editing
 
-`_build/build.py` holds the page content and generates all seven HTML files, so the sidebar and footer stay identical everywhere. Changing the HTML by hand works too, but a later run of the script would overwrite it. GitHub Pages ignores folders starting with an underscore, so `_build` never gets published.
+The homepage is built from the design files in `_build/design/` (exported from the Claude design canvas):
+
+    python3 _build/home.py        # writes index.html
+
+The case study pages still come from `_build/build.py`. After running it, run the restyle step, which swaps the old sidebar for the shared header and loads the new design layer:
+
+    python3 _build/build.py
+    python3 _build/restyle.py
+
+`_build/shared.py` holds the header, the theme switch and the Get in touch panel used by every page. `site.css` is the new design layer on top of `style.css`. Light is the default theme; the switch in the header saves the visitor's choice.
+
+Brand logos live in `assets/logos/`. They come from Wikimedia Commons, the ZEN.COM brand kit, the Madame Tussauds site and Simple Icons (Nike). GitHub Pages ignores folders starting with an underscore, so `_build` never gets published.
 
 ## Publishing to GitHub Pages
 

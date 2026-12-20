@@ -15,62 +15,27 @@
 <meta name="description" content="A controlled experiment with 192 participants on AI product recommendations and consumer choice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="site.css">
 <script>
-(function(){var t="dark";try{t=localStorage.getItem("theme")||"dark";}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+(function(){var t="light";try{t=localStorage.getItem("theme")||"light";}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<aside class="sidebar">
-  <div class="side-top">
-    <img class="signature" src="assets/signature.png" alt="">
-    <a class="side-name" href="index.html">
-      <strong>Aron Arany-Toth</strong>
-      <span>Digital marketing and growth</span>
-    </a>
-    <button class="theme-toggle" type="button" data-theme-toggle title="Switch to light mode" aria-label="Switch to light mode">
-      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-        <path d="M20.4 14.3A8.5 8.5 0 0 1 9.7 3.6a8.5 8.5 0 1 0 10.7 10.7Z"/>
-      </svg>
-      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="12" cy="12" r="4.2"/>
-        <path d="M12 2.4v2.4M12 19.2v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.4 12h2.4M19.2 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/>
-      </svg>
-      <span class="sr-only theme-label">Light</span>
-    </button>
-    <button class="menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="sidenav" aria-label="Open menu">
-      <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
-    </button>
-  </div>
-
-  <div class="side-panel" id="sidenav">
-    <nav class="nav" aria-label="Pages">
-    <a href="index.html">Home</a>
-    <p class="nav-group">Experience</p>
-    <a href="airhint.html" class="navsub two"><span class="n1">Growth marketing</span><span class="n2">AirHint</span></a>
-    <a href="publicis.html" class="navsub two"><span class="n1">Instagram rebranding</span><span class="n2">Publicis Groupe</span></a>
-    <a href="disney.html" class="navsub two"><span class="n1">Media planning</span><span class="n2">Disney</span></a>
-    <a href="synetech.html" class="navsub two"><span class="n1">LinkedIn content strategy</span><span class="n2">Synetech</span></a>
-    <p class="nav-group">Research</p>
-    <a href="research.html" class="navsub active">AI and product choice</a>
-    <a href="research-booking.html" class="navsub">Website nudges</a>
-    <a href="content.html">Content</a>
-    <a href="skills.html">Skills and tools</a>
-    <a href="about.html">About</a>
-    </nav>
-
-    <button class="nav-connect" type="button" data-connect>Connect</button>
-
-    <div class="side-bottom">
-      <p>English · Español · Magyar</p>
-      <p>Madrid</p>
-    </div>
-  </div>
-</aside>
-<div class="scrim" data-menu-close hidden></div>
+<header class="tb">
+<div class="tb-in">
+<a class="tb-name" href="index.html">Aron Arany-Toth</a>
+<nav class="tb-nav" id="tb-nav" aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#build">Things I build</a><a href="index.html#tools">Tools</a><a href="index.html#about">About</a></nav>
+<div class="tb-act">
+<button class="tb-theme" type="button" data-theme-toggle aria-label="Switch to dark mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.3A8.5 8.5 0 0 1 9.7 3.6a8.5 8.5 0 1 0 10.7 10.7Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.4M12 19.2v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.4 12h2.4M19.2 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg><span class="sr-only theme-label">Dark</span></button>
+<button class="tb-menu" type="button" data-tb-menu aria-expanded="false" aria-controls="tb-nav">Menu</button>
+<button class="tb-cta" type="button" data-connect>Get in touch</button>
+</div>
+</div>
+</header>
 
 <main id="main">
 

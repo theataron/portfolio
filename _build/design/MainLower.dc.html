@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aron Arany-Toth homepage, lower half</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Caprasimo";src:url(/_blob/8ce78aeb9137c2abb3ae1643ec717f63) format("woff2");font-weight:400;font-display:swap}
+body{margin:0;background:#F6F5F2}
+a{color:#9A6A06}a:hover{color:#80580A}
+.w{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+.g5{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+.book{writing-mode:vertical-rl;transition:transform .22s cubic-bezier(.2,.8,.3,1)}
+.book:hover{transform:translateY(-8px)}
+.rec td,.rec th{padding:14px 20px 14px 0;text-align:left;vertical-align:top;border-top:1px solid #D6D3C9}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tick{display:flex;width:max-content;animation:tick 48s linear infinite}
+.chip{border:1px solid #D6D3C9;background:#FFFFFF;color:#15171A;border-radius:999px;padding:7px 14px;font:500 14px Inter,sans-serif;cursor:pointer;min-height:36px}
+.qwall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:64px 40px;align-items:start}
+.qw summary::-webkit-details-marker{display:none}
+.qw summary:hover .qn{text-decoration:underline}
+.qw[open] .qp{transform:rotate(45deg)}
+.qp{transition:transform .2s}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:860px){.nav,.lang{display:none !important}.menu{display:inline-block !important}.tg{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){.qwall{grid-template-columns:minmax(0,1fr);gap:40px}.qw{grid-column:auto !important}.g2,.split{grid-template-columns:minmax(0,1fr)}.g4,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}.w{padding:0 20px}}
+@media (prefers-reduced-motion:reduce){.book{transition:none}.tick{animation:none}}
+</style>
+</helmet>
+<div style="font-family:Inter,system-ui,sans-serif;color:#15171A;background:#F6F5F2;font-size:16.5px;line-height:1.65">
+<section id="quotes" style="margin-top:0;background:#15171A;padding:96px 0">
+<div class="w">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em;color:#F6F5F2">Quotes I live by</h2>
+<p style="margin:8px 0 56px;color:#9DA2AB;max-width:60ch">Lines I keep coming back to. Open one to see why.</p>
+<div class="qwall">
+<details class="qw" style="grid-column:1 / 8">
+<summary style="cursor:pointer;list-style:none">
+<span style="display:block;font-family:Archivo,sans-serif;font-weight:800;font-size:60px;line-height:1.05;letter-spacing:-.03em;color:#FFFFFF">Be curious, not judgmental.</span><span style="display:block;margin-top:10px;font:500 14px Inter,sans-serif;color:#9DA2AB">Ted Lasso, which credits Walt Whitman, who never wrote it</span>
+<span class="qn" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;font:600 14px Inter,sans-serif;color:#E2A520"><span class="qp" aria-hidden="true" style="display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid #E2A520;font-size:15px;line-height:1">+</span>Why it stuck with me</span>
+</summary>
+<p style="margin:12px 0 0;max-width:52ch;color:#C9CCD1;font-size:16px">When I hear something I disagree with, or something my first instinct is to judge, I try to stop and ask the person why, so I understand their position before I decide what I think of it. I still get to disagree afterwards.</p>
+</details>
+<details class="qw" style="grid-column:8 / 13">
+<summary style="cursor:pointer;list-style:none">
+<span style="display:block;font-family:Archivo,sans-serif;font-weight:800;font-size:34px;line-height:1.05;letter-spacing:-.03em;color:#E2A520">No one knows enough to be a pessimist.</span><span style="display:block;margin-top:10px;font:500 14px Inter,sans-serif;color:#9DA2AB">Wayne Dyer</span>
+<span class="qn" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;font:600 14px Inter,sans-serif;color:#E2A520"><span class="qp" aria-hidden="true" style="display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid #E2A520;font-size:15px;line-height:1">+</span>Why it stuck with me</span>
+</summary>
+<p style="margin:12px 0 0;max-width:52ch;color:#C9CCD1;font-size:16px">I have always been an optimist, and seeing the glass as half full is one of the things I am actually good at. You cannot know what is coming, or what you will have the chance to do. If you asked the person you were five years ago to predict where you are now, they would get almost none of it right.</p>
+</details>
+<details class="qw" style="grid-column:2 / 9">
+<summary style="cursor:pointer;list-style:none">
+<span style="display:block;font-family:Archivo,sans-serif;font-weight:800;font-size:36px;line-height:1.05;letter-spacing:-.03em;color:#FFFFFF">You cannot wish for an easy life and a good character. One is the price of the other.</span><span style="display:block;margin-top:10px;font:500 14px Inter,sans-serif;color:#9DA2AB">Alex Hormozi</span>
+<span class="qn" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;font:600 14px Inter,sans-serif;color:#E2A520"><span class="qp" aria-hidden="true" style="display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid #E2A520;font-size:15px;line-height:1">+</span>Why it stuck with me</span>
+</summary>
+<p style="margin:12px 0 0;max-width:52ch;color:#C9CCD1;font-size:16px">His point is that character gets built by doing hard things, so you do not get to order both. I use it as a filter. I try to take the route that makes for a more interesting person and a more colourful life, which is almost never the comfortable one.</p>
+</details>
+<details class="qw" style="grid-column:9 / 13">
+<summary style="cursor:pointer;list-style:none">
+<span style="display:block;font-family:Archivo,sans-serif;font-weight:800;font-size:44px;line-height:1.05;letter-spacing:-.03em;color:#E2A520">Winners lose more than losers ever will.</span>
+<span class="qn" style="display:inline-flex;align-items:center;gap:8px;margin-top:14px;font:600 14px Inter,sans-serif;color:#E2A520"><span class="qp" aria-hidden="true" style="display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid #E2A520;font-size:15px;line-height:1">+</span>Why it stuck with me</span>
+</summary>
+<p style="margin:12px 0 0;max-width:52ch;color:#C9CCD1;font-size:16px">This one is about experimentation. You have to run a lot of tests and fail most of them before you find the thing that works, and you never find out if you never run them.</p>
+</details>
+</div>
+</div>
+</section>
+<section class="w" style="padding-top:96px;padding-bottom:96px">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em">Results, dated</h2>
+<p style="margin:8px 0 28px;color:#555B64;max-width:60ch">All the numbers from this page in one place, and where they come from.</p>
+<div style="overflow-x:auto">
+<table class="rec" style="border-collapse:collapse;width:100%;min-width:720px;font-size:15px;line-height:1.5">
+<thead><tr style="color:#7C828B;font-size:13px"><th style="font-weight:500">When</th><th style="font-weight:500">Where</th><th style="font-weight:500">What</th><th style="font-weight:500">Result</th><th style="font-weight:500">Measured with</th></tr></thead>
+<tbody>
+<tr><td style="color:#555B64">[Month] 2026</td><td>AirHint</td><td>Deals page relaunch</td><td style="font-weight:600;color:#9A6A06">×2.9 conversion</td><td style="color:#555B64">GA4, before and after</td></tr>
+<tr><td style="color:#555B64">2026</td><td>AirHint</td><td>Traffic from AI assistants</td><td style="font-weight:600;color:#9A6A06">4% of visits, 15% of conversions</td><td style="color:#555B64">GA4 referral source</td></tr>
+<tr><td style="color:#555B64">2024 to 2025</td><td>Publicis Groupe Hungary</td><td>Instagram relaunch</td><td style="font-weight:600;color:#9A6A06">+252% views, +199% interactions, +134% profile visits</td><td style="color:#555B64">Instagram insights, period vs period</td></tr>
+<tr><td style="color:#555B64">2024 to 2025</td><td>Publicis Groupe Hungary</td><td>Instagram relaunch</td><td style="font-weight:600;color:#9A6A06">4.31% engagement rate</td><td style="color:#555B64">Highest in the competitive set</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="about" style="background:#EDEBE5;padding:96px 0">
+<div class="w split" style="grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:start">
+<div>
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em">About</h2>
+<p style="margin:12px 0 0;color:#383D45;max-width:52ch">I grew up liking numbers. Maths was the thing I was good at, so for five years I taught it on Saturdays to rooms like this one.</p>
+<p style="margin:14px 0 0;color:#383D45;max-width:52ch">Then numbers alone stopped being enough. I wanted to decide why we were doing something, not just calculate it. That took me from media planning into strategy at Publicis, and then to AirHint, the first place where the whole funnel is mine.</p>
+<p style="margin:14px 0 0;color:#383D45;max-width:52ch">Now I'm also working on my own projects, Rokonszavak and STREETDARE. I build them with Claude, without coding, and I learn more from them than from most courses.</p>
+<p style="margin:14px 0 0;color:#383D45;max-width:52ch">Agency, B2B, early stage startup, all in three years. Each one taught me something different. Mostly that nobody shares a post about enterprise software for fun.</p>
+<p style="margin:14px 0 0;color:#383D45;max-width:52ch">Outside work I play volleyball, I'm writing a novel in Hungarian, and I've been an extra in Halo and The Witcher. I put the milk in before the cereal. If you disagree but don't judge me, you already live by my fourth quote.</p>
+</div>
+<div style="display:grid;gap:20px;padding-top:8px">
+<figure style="margin:0"><img src="/_blob/5151c292f84da73b9e0db97bad4c89fe" alt="A full classroom of secondary students during a Saturday maths class" style="width:100%;aspect-ratio:3 / 2;object-fit:cover;border-radius:8px;display:block"><figcaption style="margin-top:8px;font-size:14px;color:#555B64">Saturday maths class</figcaption></figure>
+<figure style="margin:0"><img src="/_blob/59a99ea5719af545b150fa65158027cf" alt="Aron with the Madrid volleyball group after a game on an outdoor court" style="width:100%;aspect-ratio:3 / 2;object-fit:cover;object-position:50% 70%;border-radius:8px;display:block"><figcaption style="margin-top:8px;font-size:14px;color:#555B64">Volleyball in Madrid</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="articles" class="w" style="padding-top:96px;padding-bottom:40px">
+<h2 style="margin:0 0 20px;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em">Articles</h2>
+<a href="#" style="display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid #D6D3C9;color:#15171A;text-decoration:none;flex-wrap:wrap"><span style="font-weight:500;font-size:18px">What I do at Influnter, day to day</span><span style="color:#7C828B">[Date]</span></a>
+<a href="#" style="display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid #D6D3C9;color:#15171A;text-decoration:none;flex-wrap:wrap"><span style="font-weight:500;font-size:18px">Why AI assistants send AirHint its best visitors</span><span style="color:#7C828B">[Date]</span></a>
+<a href="#" style="display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid #D6D3C9;color:#15171A;text-decoration:none;flex-wrap:wrap"><span style="font-weight:500;font-size:18px">Does an AI recommendation change what you buy? What my master's thesis found</span><span style="color:#7C828B">2026</span></a>
+<a href="#" style="display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid #D6D3C9;border-bottom:1px solid #D6D3C9;color:#15171A;text-decoration:none;flex-wrap:wrap"><span style="font-weight:500;font-size:18px">Building STREETDARE: the scan flow</span><span style="color:#7C828B">[Date]</span></a>
+</section>
+
+<footer id="contact" class="w" style="padding-top:64px;padding-bottom:88px">
+<div style="background:#15171A;color:#F6F5F2;border-radius:10px;padding:48px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 380px">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:32px;letter-spacing:-.02em">Work with me</h2>
+<p style="margin:10px 0 0;color:#C9CCD1;max-width:52ch">Monthly growth retainers for small teams with no marketer yet, or a full-time growth role. LinkedIn is where I reply fastest.</p>
+</div>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a href="#" style="background:#E2A520;color:#241B06;text-decoration:none;padding:14px 26px;border-radius:6px;font-weight:700;font-size:17px">Get in touch</a>
+<a href="#" style="border:1px solid #F6F5F2;color:#F6F5F2;text-decoration:none;padding:13px 22px;border-radius:6px;font-weight:600">Check my CV</a>
+<a href="#" style="border:1px solid #F6F5F2;color:#F6F5F2;text-decoration:none;padding:11px 22px;border-radius:6px;font-weight:600">LinkedIn</a>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3110}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -177,3 +177,62 @@
     });
   });
 })();
+
+/* ---------- New header: menu on phones ---------- */
+(function () {
+  "use strict";
+  var btn = document.querySelector("[data-tb-menu]");
+  var nav = document.getElementById("tb-nav");
+  if (!btn || !nav) return;
+  var set = function (open) {
+    nav.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "Close" : "Menu";
+  };
+  btn.addEventListener("click", function () { set(btn.getAttribute("aria-expanded") !== "true"); });
+  nav.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { set(false); }); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { set(false); btn.focus(); }
+  });
+})();
+
+/* ---------- Homepage tools: search, categories, show all ---------- */
+(function () {
+  "use strict";
+  var list = document.getElementById("tl-list");
+  if (!list) return;
+  var items = Array.prototype.slice.call(list.querySelectorAll(".tl"));
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip[data-tcat]"));
+  var q = document.getElementById("tl-q");
+  var more = document.getElementById("tl-more");
+  var count = document.getElementById("tl-count");
+  var cat = "all", expanded = false;
+  var apply = function () {
+    var term = q.value.trim().toLowerCase();
+    var filtering = cat !== "all" || term !== "";
+    var shown = 0;
+    items.forEach(function (li) {
+      var match = (cat === "all" || li.getAttribute("data-tcat") === cat) &&
+                  (!term || li.getAttribute("data-q").indexOf(term) !== -1);
+      var visible = match && (filtering || expanded || !li.hasAttribute("data-more"));
+      li.hidden = !visible;
+      if (match) shown++;
+    });
+    more.hidden = filtering;
+    more.setAttribute("aria-expanded", expanded ? "true" : "false");
+    more.querySelector("span").textContent = expanded ? "Show fewer" : "Show all " + items.length + " tools";
+    count.textContent = !filtering ? "" : shown ? "Showing " + shown + " of " + items.length + " tools"
+      : 'No tool matches "' + q.value.trim() + '". Try a category instead.';
+  };
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      cat = c.getAttribute("data-tcat");
+      chips.forEach(function (x) { x.setAttribute("aria-pressed", x === c ? "true" : "false"); });
+      apply();
+    });
+  });
+  q.addEventListener("input", apply);
+  q.addEventListener("keydown", function (e) { if (e.key === "Escape") { q.value = ""; apply(); } });
+  more.addEventListener("click", function () { expanded = !expanded; apply(); });
+  apply();
+})();

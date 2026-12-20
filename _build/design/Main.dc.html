@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aron Arany-Toth homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Caprasimo";src:url(/_blob/8ce78aeb9137c2abb3ae1643ec717f63) format("woff2");font-weight:400;font-display:swap}
+body{margin:0;background:#F6F5F2}
+a{color:#9A6A06}a:hover{color:#80580A}
+.w{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+.g5{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+.book{writing-mode:vertical-rl;transition:transform .22s cubic-bezier(.2,.8,.3,1)}
+.book:hover{transform:translateY(-8px)}
+.rec td,.rec th{padding:14px 20px 14px 0;text-align:left;vertical-align:top;border-top:1px solid #D6D3C9}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tick{display:flex;width:max-content;animation:tick 48s linear infinite}
+.chip{border:1px solid #D6D3C9;background:#FFFFFF;color:#15171A;border-radius:999px;padding:7px 14px;font:500 14px Inter,sans-serif;cursor:pointer;min-height:36px}
+.qwall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:64px 40px;align-items:start}
+.qw summary::-webkit-details-marker{display:none}
+.qw summary:hover .qn{text-decoration:underline}
+.qw[open] .qp{transform:rotate(45deg)}
+.qp{transition:transform .2s}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:860px){.nav,.lang{display:none !important}.menu{display:inline-block !important}.tg{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){.qwall{grid-template-columns:minmax(0,1fr);gap:40px}.qw{grid-column:auto !important}.g2,.split{grid-template-columns:minmax(0,1fr)}.g4,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}.w{padding:0 20px}}
+@media (prefers-reduced-motion:reduce){.book{transition:none}.tick{animation:none}}
+</style>
+</helmet>
+<div style="font-family:Inter,system-ui,sans-serif;color:#15171A;background:#F6F5F2;font-size:16.5px;line-height:1.65">
+
+<header style="position:sticky;top:0;z-index:5;background:rgba(246,245,242,.94);border-bottom:1px solid #E4E1D8">
+<div class="w" style="display:flex;align-items:center;gap:28px;min-height:64px">
+<a href="#" style="font-family:Archivo,sans-serif;font-weight:700;font-size:18px;color:#15171A;text-decoration:none">Aron Arany-Toth</a>
+<nav class="nav" aria-label="Main" style="display:flex;gap:24px;flex:1;flex-wrap:wrap;font-weight:500;font-size:15px">
+<a href="#work" style="color:#15171A;text-decoration:none">Work</a>
+<a href="#build" style="color:#15171A;text-decoration:none">Things I build</a>
+<a href="#tools" style="color:#15171A;text-decoration:none">Tools</a>
+<a href="#about" style="color:#15171A;text-decoration:none">About</a>
+<a href="#articles" style="color:#15171A;text-decoration:none">Articles</a>
+</nav>
+<span class="lang" style="font-size:14px;color:#555B64">EN / ES / HU</span>
+<button type="button" class="menu" style="display:none;margin-left:auto;border:1px solid #15171A;background:transparent;border-radius:6px;padding:8px 14px;font:600 14px Inter,sans-serif;color:#15171A;min-height:40px">Menu</button>
+<a href="#contact" style="background:#E2A520;color:#241B06;text-decoration:none;padding:9px 16px;border-radius:6px;font-weight:700;font-size:14px">Get in touch</a>
+</div>
+</header>
+
+<div aria-hidden="true" style="overflow:hidden;border-bottom:1px solid #E4E1D8;background:#FFFFFF;padding:10px 0">
+<div class="tick">
+<sc-for list="{{tickerItems}}" as="t" hint-placeholder-count="20"><span style="display:inline-flex;align-items:center;gap:18px;padding-right:18px;font-family:Archivo,sans-serif;font-weight:700;font-size:15px;color:#383D45;white-space:nowrap"><span style="{{t.spine}}"></span>{{t.label}}</span></sc-for>
+</div>
+</div>
+
+<section class="w split" style="padding-top:72px;padding-bottom:64px">
+<div>
+<h1 style="margin:0;font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(44px,5.6vw,76px);line-height:1;letter-spacing:-.035em">Curious human first. Growth and digital marketer second.</h1>
+<p style="margin:28px 0 0;font-size:19px;line-height:1.6;color:#383D45;max-width:56ch">I run growth at AirHint, a flight price prediction tool, and influencer campaigns at Influnter. Before that I planned media for Disney+ and National Geographic at Publicis. On the side I'm building STREETDARE, a T-shirt that gets strangers talking.</p>
+<p style="margin:16px 0 0;color:#555B64;font-size:15px">Based in Madrid. English, Spanish and Hungarian.</p>
+<div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap">
+<a href="#contact" style="background:#E2A520;color:#241B06;text-decoration:none;padding:14px 26px;border-radius:6px;font-weight:700;font-size:17px">Get in touch</a>
+<a href="#work" style="border:1px solid #15171A;color:#15171A;text-decoration:none;padding:13px 24px;border-radius:6px;font-weight:600;font-size:17px">See my work</a>
+</div>
+</div>
+<div style="position:relative;padding:0 22px 22px 0">
+<div aria-hidden="true" style="position:absolute;left:22px;top:22px;right:0;bottom:0;background:#E2A520;border-radius:8px"></div>
+<img src="/_blob/39c0d45698f6511185cbe626c3752671" alt="Aron Arany-Toth smiling, in a black T-shirt" style="position:relative;width:100%;aspect-ratio:4 / 5;object-fit:cover;object-position:50% 30%;border-radius:8px;display:block">
+<img src="/_blob/cdfbfab425ae6c310615d4fb5d2f3e6a" alt="Aron's signature" style="position:absolute;left:24px;bottom:44px;width:42%;opacity:.9">
+<div aria-hidden="true" style="position:absolute;right:-6px;bottom:22px;display:flex;align-items:flex-end;gap:3px">
+<span style="width:18px;height:92px;background:#3D4654;border-radius:2px 2px 1px 1px"></span>
+<span style="width:18px;height:76px;background:#7A5B23;border-radius:2px 2px 1px 1px"></span>
+<span style="width:18px;height:104px;background:#3B5058;border-radius:2px 2px 1px 1px;transform:rotate(9deg);transform-origin:bottom left"></span>
+</div>
+</div>
+</section>
+
+<section class="w" style="padding-bottom:88px">
+<div style="background:#FFFFFF;border:1px solid #E4E1D8;border-radius:10px;padding:32px 32px 28px;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:flex-end">
+<div style="flex:1 1 260px">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:24px;letter-spacing:-.02em">What's on my shelf</h2>
+<p style="margin:8px 0 0;color:#555B64;max-width:36ch">The things I'm good at. Click a book to see where I used it.</p>
+</div>
+<div style="flex:0 1 auto;max-width:100%;overflow-x:auto">
+<div style="display:flex;align-items:flex-end;gap:16px">
+<svg viewBox="0 0 82 150" aria-hidden="true" style="width:54px;flex-shrink:0;fill:none;stroke:#8C9A8E;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round"><path d="M41 104 C30 84 24 62 28 40 C38 54 44 76 41 104Z"></path><path d="M41 104 C52 86 60 66 58 44 C47 58 39 80 41 104Z"></path><path d="M41 106 C28 94 16 82 13 64 C27 72 38 88 41 106Z"></path><path d="M41 106 C55 95 67 84 70 66 C56 74 44 89 41 106Z"></path><path d="M14 104 L68 104 L61 144 L21 144 Z"></path></svg>
+<ul style="list-style:none;margin:0;padding:0;display:flex;align-items:flex-end;gap:5px">
+<sc-for list="{{books}}" as="b" hint-placeholder-count="5"><li class="book" style="{{b.style}}"><a href="#work" style="color:inherit;text-decoration:none">{{b.label}}</a></li></sc-for>
+</ul>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:3px">
+<sc-for list="{{flats}}" as="f" hint-placeholder-count="5"><li style="{{f.style}}">{{f.label}}</li></sc-for>
+</ul>
+<svg viewBox="0 0 74 150" aria-hidden="true" style="width:50px;flex-shrink:0;fill:none;stroke:#8C9A8E;stroke-width:2.2;stroke-linejoin:round"><path d="M29 106 L29 50 a8 8 0 0 1 16 0 L45 106Z"></path><path d="M29 84 L20 84 a6 6 0 0 1 -6 -6 L14 64 a5 5 0 0 1 10 0 L24 74 a2 2 0 0 0 2 2 L29 76Z"></path><path d="M45 74 L54 74 a6 6 0 0 0 6 -6 L60 52 a5 5 0 0 0 -10 0 L50 64 a2 2 0 0 1 -2 2 L45 66Z"></path><path d="M11 106 L63 106 L56 144 L18 144 Z"></path></svg>
+</div>
+<div aria-hidden="true" style="height:5px;margin-top:1px;border-radius:2px;background:linear-gradient(180deg,#C8C2B4,#A79F8D)"></div>
+</div>
+</div>
+</section>
+
+<section id="work" class="w" style="padding-bottom:96px">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em">Selected work</h2>
+<p style="margin:8px 0 36px;color:#555B64;max-width:60ch">Some of the work I'm proudest of so far.</p>
+<article class="split" style="margin-bottom:56px">
+<div role="img" aria-label="AirHint: a flight deal card for Faro at 15 euros above a falling price line" style="position:relative;width:100%;aspect-ratio:16 / 10;border-radius:8px;overflow:hidden;background:#EAF0F7">
+<svg viewBox="0 0 640 400" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%"><path d="M0 150 C90 140 120 200 200 220 S330 180 380 260 S520 330 640 320" fill="none" stroke="#3567A6" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round" opacity=".5"/><path d="M0 150 C90 140 120 200 200 220 S330 180 380 260" fill="none" stroke="#3567A6" stroke-width="4" stroke-linecap="round"/><circle cx="380" cy="260" r="9" fill="#E2A520" stroke="#15171A" stroke-width="3"/></svg>
+<span style="position:absolute;left:28px;top:24px;font:800 30px/1 Archivo,sans-serif;color:#3567A6;letter-spacing:-.03em">AirHint</span>
+<div style="position:absolute;right:26px;top:26px;width:42%;background:#FFFFFF;border-radius:12px;padding:14px;box-shadow:0 16px 30px -18px rgba(21,40,70,.55)">
+<div style="display:flex;align-items:center;gap:10px"><span style="width:34px;height:34px;border-radius:7px;background:#2E8B84;color:#fff;font:700 11px/34px Inter,sans-serif;text-align:center">FAO</span><span style="font:600 15px/1.2 Inter,sans-serif;color:#15171A">Faro<br><span style="font-weight:400;font-size:12px;color:#7C828B">from Madrid</span></span></div>
+<p style="margin:10px 0 8px;font:800 26px/1 Archivo,sans-serif;color:#15171A">15 € <span style="font:500 12px Inter,sans-serif;color:#7C828B">one-way</span></p>
+<div style="display:flex;gap:6px"><span style="flex:1;background:#3567A6;color:#fff;border-radius:6px;text-align:center;font:600 12px/30px Inter,sans-serif">Book 15 €</span><span style="border:1px solid #D2DAE4;border-radius:6px;padding:0 10px;font:600 12px/28px Inter,sans-serif;color:#3567A6">Predict</span></div>
+</div>
+</div>
+<div>
+<p style="margin:0;color:#555B64;font-size:14px">AirHint, since May 2026</p>
+<h3 style="margin:4px 0 8px;font-family:Archivo,sans-serif;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-.015em;font-size:32px">Growth at AirHint</h3>
+<p style="margin:0;color:#383D45">AirHint predicts whether a flight price will rise or fall, and tells you when to book. I work directly with the CEO on conversion, A/B tests, analytics, the CRM and new revenue.</p>
+<p style="margin:14px 0 0;color:#383D45"><b style="color:#9A6A06">×2.9 conversions</b> from deals page visitors after the relaunch, and <b style="color:#9A6A06">+27%</b> homepage to deals click-through after the new header.</p>
+<a href="#" style="display:inline-block;margin-top:10px;font-weight:600">Read the case study</a>
+</div>
+</article>
+<div class="g2">
+<article>
+<div role="img" aria-label="Influnter: three creator story frames fanned out on black, with the Influnter logo" style="position:relative;width:100%;aspect-ratio:16 / 10;border-radius:8px;overflow:hidden;background:#0B0B0D">
+<img src="/_blob/cb63fb10329ca677dee3d4e6c90eea0b" alt="" style="position:absolute;left:28px;bottom:28px;width:36%">
+<div style="position:absolute;right:10%;top:12%;height:78%;aspect-ratio:9 / 16">
+<div style="position:absolute;inset:0;transform:translateX(-64%) rotate(-9deg);background:#2E3192;border-radius:14px;border:3px solid #F6F5F2"></div>
+<div style="position:absolute;inset:0;transform:translateX(64%) rotate(9deg);background:#E07BB5;border-radius:14px;border:3px solid #F6F5F2"></div>
+<div style="position:absolute;inset:0;background:#F6F5F2;border-radius:14px;border:3px solid #F6F5F2;overflow:hidden">
+<div style="display:flex;gap:3px;padding:8px 8px 0"><span style="flex:1;height:3px;border-radius:2px;background:#15171A"></span><span style="flex:1;height:3px;border-radius:2px;background:#C9CCD1"></span><span style="flex:1;height:3px;border-radius:2px;background:#C9CCD1"></span></div>
+<div style="display:flex;align-items:center;gap:6px;padding:8px"><span style="width:18px;height:18px;border-radius:50%;background:#E07BB5"></span><span style="width:46%;height:6px;border-radius:3px;background:#15171A"></span></div>
+<svg viewBox="0 0 40 40" aria-hidden="true" style="position:absolute;left:50%;top:50%;width:34%;transform:translate(-50%,-50%)"><circle cx="20" cy="20" r="19" fill="#15171A"/><path d="M16 12 L29 20 L16 28Z" fill="#F6F5F2"/></svg>
+<div style="position:absolute;left:8px;right:8px;bottom:10px;display:grid;gap:4px"><span style="height:6px;border-radius:3px;background:#15171A;width:80%"></span><span style="height:6px;border-radius:3px;background:#9DA2AB;width:55%"></span></div>
+</div>
+</div>
+</div>
+<p style="margin:18px 0 0;color:#555B64;font-size:14px">Influnter, since Sep 2024</p>
+<h3 style="margin:4px 0 8px;font-family:Archivo,sans-serif;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-.015em">Creator campaigns at Influnter</h3>
+<p style="margin:0;color:#383D45">I connect brands with Hungarian creators. I build the shortlists and proposals, brief the creators and follow the content through to approval. Brands include Nike, Costa Coffee, Madame Tussauds and ChatGPT.</p>
+<a href="#" style="display:inline-block;margin-top:10px;font-weight:600">Read the case study</a>
+</article>
+<article>
+<img src="/_blob/351a74c5a67741e21be39485ac06af08" alt="Disney+ Shōgun poster in a Budapest bus shelter" style="width:100%;aspect-ratio:16 / 10;object-fit:cover;border-radius:8px;display:block">
+<p style="margin:18px 0 0;color:#555B64;font-size:14px">Publicis Groupe Hungary, 2022 to 2024</p>
+<h3 style="margin:4px 0 8px;font-family:Archivo,sans-serif;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-.015em">Media planning for Disney+ and National Geographic</h3>
+<p style="margin:0;color:#383D45"><b style="color:#9A6A06">5+ markets</b> across TV, OOH, radio, digital and partnerships, including the Shōgun launch.</p>
+<a href="#" style="display:inline-block;margin-top:10px;font-weight:600">Read the case study</a>
+</article>
+<article>
+<div role="img" aria-label="Publicis Groupe Hungary Instagram: a profile grid of four relaunch posts, White Lotus, Marketing Acronyms, Perfect Match and Connections" style="position:relative;width:100%;aspect-ratio:16 / 10;border-radius:8px;overflow:hidden;background:#111214">
+<span style="position:absolute;left:28px;top:26px;font:800 24px/1 Archivo,sans-serif;color:#FFFFFF;letter-spacing:.06em">PUBLICIS</span>
+<div style="position:absolute;left:28px;bottom:26px;display:flex;align-items:center;gap:10px"><span style="width:38px;height:38px;border-radius:50%;border:2px solid #E2A520;background:#FFFFFF"></span><span style="display:grid;gap:5px"><span style="width:96px;height:7px;border-radius:4px;background:#FFFFFF"></span><span style="width:64px;height:7px;border-radius:4px;background:#5C616B"></span></span></div>
+<div style="position:absolute;right:28px;top:50%;transform:translateY(-50%) rotate(-4deg);width:50%;background:#FFFFFF;border-radius:12px;padding:8px;display:grid;grid-template-columns:repeat(2,1fr);gap:6px;box-shadow:0 22px 40px -20px rgba(0,0,0,.8)">
+<img src="/_blob/e6a618d05416d8cff8527552ee2e19ec" alt="" style="width:100%;aspect-ratio:4 / 5;object-fit:cover;border-radius:4px;display:block;">
+<img src="/_blob/4852a371abfabb1523926e55835971d8" alt="" style="width:100%;aspect-ratio:4 / 5;object-fit:cover;border-radius:4px;display:block;">
+<img src="/_blob/92e6cfbb67839c36c4cf3d38f23caed2" alt="" style="width:100%;aspect-ratio:4 / 5;object-fit:cover;border-radius:4px;display:block;">
+<img src="/_blob/a70adce64a2ce801f7ff95e66f7b157d" alt="" style="width:100%;aspect-ratio:4 / 5;object-fit:cover;border-radius:4px;display:block;">
+</div>
+</div>
+<p style="margin:18px 0 0;color:#555B64;font-size:14px">Publicis Groupe Hungary, 2024 to 2025</p>
+<h3 style="margin:4px 0 8px;font-family:Archivo,sans-serif;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-.015em">Relaunching the agency's own Instagram</h3>
+<p style="margin:0;color:#383D45"><b style="color:#9A6A06">+252% views</b>, from about 8,900 to 31,400. Interactions went up 199% and profile visits 134%. The engagement rate reached 4.31%, the highest among the competitors.</p>
+<a href="#" style="display:inline-block;margin-top:10px;font-weight:600">Read the case study</a>
+</article>
+<article>
+<div role="img" aria-label="Synetech: two LinkedIn posts, Synetech IA subject by subject and the LearnTec Karlsruhe trade fair announcement, on purple" style="position:relative;width:100%;aspect-ratio:16 / 10;border-radius:8px;overflow:hidden;background:#5B3F8C">
+<span style="position:absolute;left:28px;top:26px;font:800 24px/1 Archivo,sans-serif;color:#FFFFFF;letter-spacing:.08em">SYNETECH</span>
+<img src="/_blob/29427a37d2acfdbddd822396d665f782" alt="" style="position:absolute;left:30%;top:20%;width:30%;border-radius:6px;transform:rotate(-6deg);box-shadow:0 20px 36px -18px rgba(0,0,0,.7)">
+<img src="/_blob/cda1c5d7c449502dfd1175d22735dccd" alt="" style="position:absolute;right:7%;top:14%;width:36%;border-radius:6px;transform:rotate(5deg);box-shadow:0 20px 36px -18px rgba(0,0,0,.7)">
+</div>
+<p style="margin:18px 0 0;color:#555B64;font-size:14px">Synetech, April to July 2026</p>
+<h3 style="margin:4px 0 8px;font-family:Archivo,sans-serif;font-weight:700;font-size:24px;line-height:1.2;letter-spacing:-.015em">LinkedIn content strategy for Synetech</h3>
+<p style="margin:0;color:#383D45">Classroom technology, sold to schools in Spain. I benchmarked the website and the LinkedIn content against four competitors, then wrote the digital strategy and most of the posts, in Spanish.</p>
+<a href="#" style="display:inline-block;margin-top:10px;font-weight:600">Read the case study</a>
+</article>
+</div>
+</section>
+
+
+<section id="brands" class="w" style="padding-bottom:96px">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em">Brands I've worked with</h2>
+<p style="margin:8px 0 36px;color:#555B64;max-width:60ch">Grouped by where I worked with them.</p>
+<div style="display:flex;flex-direction:column;gap:36px">
+<div>
+<p style="margin:0 0 14px;font-family:Archivo,sans-serif;font-weight:600;font-size:17px">Through Publicis Groupe Hungary</p>
+<div class="g5">
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">Disney+</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">National Geographic</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">Disney Channel</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">Diageo</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">Lindt</div>
+</div>
+</div>
+<div>
+<p style="margin:0 0 14px;font-family:Archivo,sans-serif;font-weight:600;font-size:17px">Through Influnter</p>
+<div class="g5">
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">Nike</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">ZEN.COM</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">Electrolux</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">Costa Coffee</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">Madame Tussauds</div>
+<div data-picture-slot="contain" style="aspect-ratio:3 / 2;background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#7C828B;font-size:14px">ChatGPT</div>
+</div>
+</div>
+</div>
+</section>
+<section id="build" style="background:#FFFFFF;border-top:1px solid #E4E1D8;border-bottom:1px solid #E4E1D8;padding:96px 0">
+<div class="w">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em">Things I build</h2>
+<p style="margin:8px 0 48px;color:#555B64;max-width:60ch">My own projects. I build them with Claude, without coding, and I write down what worked and what didn't.</p>
+<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-bottom:80px">
+<div role="img" aria-label="STREETDARE: the logo, the line The shirt that makes the first step, and the back of the shirt with a QR code inside a red star" style="position:relative;width:100%;aspect-ratio:1200 / 630;border-radius:8px;overflow:hidden;background:#000;display:flex;align-items:center">
+<div style="flex:1;padding:0 0 0 28px;display:grid;gap:16px">
+<img src="/_blob/b45103e9beeddaaa1c44ea8f8f8841c2" alt="" style="width:92%;display:block">
+<p style="margin:0;font-family:Caprasimo,Georgia,serif;font-size:24px;line-height:1.05;color:#FFFFFF">The shirt that makes the <span style="color:#E20000">first step.</span></p>
+</div>
+<img src="/_blob/25ad988496643280b594459e9cc57239" alt="" style="height:86%;width:auto;margin:0 18px 0 8px;object-fit:contain;filter:drop-shadow(0 16px 26px rgba(255,255,255,.12))">
+</div>
+<div>
+<p style="margin:0;color:#555B64;font-size:14px">In progress</p>
+<h3 style="margin:4px 0 12px;font-family:Archivo,sans-serif;font-weight:800;font-size:36px;letter-spacing:-.03em">STREETDARE</h3>
+<p style="margin:0;color:#383D45;max-width:46ch">A T-shirt with your own QR code on the back. Someone scans it, gets a dare, and you do it together. I'm building the scan flow, pricing and waitlist, and writing up each step.</p>
+<p style="margin:16px 0 0;color:#383D45"><b style="color:#9A6A06">[N] people</b> on the waitlist.</p>
+<a href="#" style="display:inline-block;margin-top:12px;font-weight:600">Read the build log</a>
+</div>
+</div>
+<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+<div>
+<p style="margin:0;color:#555B64;font-size:14px">Live at rokonszavak.hu</p>
+<h3 style="margin:4px 0 12px;font-family:Archivo,sans-serif;font-weight:800;font-size:36px;letter-spacing:-.03em">Rokonszavak</h3>
+<p style="margin:0;color:#383D45;max-width:46ch">A daily Hungarian word game. Sixteen words, four hidden groups. I write every puzzle around Hungarian grammar and decide what to change from GA4 data.</p>
+<p style="margin:16px 0 0;color:#383D45"><b style="color:#9A6A06">[N] daily players</b>.</p>
+<a href="#" style="display:inline-block;margin-top:12px;font-weight:600">How I built it</a>
+</div>
+<img src="/_blob/a6e89257d3ad9096063313332dca0d1a" alt="Rokonszavak share image: Which four words belong together? A dark board of sixteen Hungarian words, four of them picked in green, teal, blue and purple" style="width:100%;aspect-ratio:1200 / 630;object-fit:cover;border-radius:8px;border:1px solid #E4E1D8;display:block">
+</div>
+</div>
+</section>
+
+
+<section id="tools" class="w" style="padding-top:96px">
+<div style="display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap">
+<div>
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em">Tools I use</h2>
+<p style="margin:8px 0 0;color:#555B64;max-width:60ch">The tools I work with, and how well I actually know them.</p>
+</div>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;color:#555B64;flex:0 1 320px">Search for a tool
+<input type="search" value="{{q}}" onChange="{{onQ}}" placeholder="GA4, Brevo, Figma…" style="font:400 16px Inter,sans-serif;padding:12px 14px;border:1px solid #D6D3C9;border-radius:6px;background:#FFFFFF;color:#15171A;min-height:44px;box-sizing:border-box">
+</label>
+</div>
+<div role="group" aria-label="Filter by category" style="display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 20px">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="8"><button type="button" class="chip" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="{{c.style}}">{{c.label}}</button></sc-for>
+</div>
+<p style="margin:0 0 12px;font-size:14px;color:#7C828B">{{countLabel}}</p>
+<ul class="tg" style="list-style:none;margin:0;padding:0">
+<sc-for list="{{tools}}" as="t" hint-placeholder-count="9"><li style="background:#FFFFFF;border:1px solid #E4E1D8;border-radius:8px;padding:16px 18px">
+<div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><span style="font-family:Archivo,sans-serif;font-weight:700;font-size:16px">{{t.name}}</span><span style="{{t.lvlStyle}}">{{t.lvl}}</span></div>
+<p style="margin:6px 0 0;font-size:14px;line-height:1.5;color:#555B64">{{t.note}}</p>
+</li></sc-for>
+</ul>
+<sc-if value="{{showToggle}}" hint-placeholder-val="{{ true }}">
+<button type="button" onClick="{{toggle}}" aria-expanded="{{expanded}}" style="margin-top:16px;display:inline-flex;align-items:center;gap:8px;border:1px solid #15171A;background:transparent;border-radius:6px;padding:10px 16px;font:600 15px Inter,sans-serif;color:#15171A;cursor:pointer;min-height:44px">{{toggleLabel}}<svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" style="{{chev}}"><path d="M3 5 L7 9 L11 5" fill="none" stroke="#15171A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+</sc-if>
+</section>
+
+
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6110}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { q:'', cat:'all' }; }
+  renderVals() {
+    const C = { sp1:['#3D4654','#EEF1F6'], sp2:['#7A5B23','#FBF1DC'], sp3:['#E2A520','#241B06'], sp4:['#3B5058','#E5F0F4'], sp5:['#4C3F5E','#EDE6F6'] };
+    const base = 'width:30px;padding:12px 0;border-radius:3px 3px 1px 1px;font-family:Archivo,sans-serif;font-weight:600;font-size:12px;white-space:nowrap;display:flex;align-items:center;justify-content:center;box-shadow:inset -2px 0 0 rgba(0,0,0,.08),inset 2px 0 0 rgba(255,255,255,.4)';
+    const books = [['SEO','sp1',128],['CRM','sp3',116],['CRO','sp4',136],['Maths','sp2',110],['Social media','sp5',142]].map(b => ({ label:b[0], style: base + ';height:' + b[2] + 'px;background:' + C[b[1]][0] + ';color:' + C[b[1]][1] }));
+    const flats = [['Statistics','sp4',124],['Claude automation','sp1',160],['Website building','sp5',150],['Media planning','sp2',150],['Growth marketing','sp3',176]].map((f,i) => ({ label:f[0], style:'height:27px;display:flex;align-items:center;justify-content:center;border-radius:2px;font-family:Archivo,sans-serif;font-weight:600;font-size:12px;white-space:nowrap;width:' + f[2] + 'px;background:' + C[f[1]][0] + ';color:' + C[f[1]][1] + (i%2 ? ';margin-right:7px' : ';margin-left:9px') }));
+    const T = [
+      ['Google Analytics 4','analytics','d','AirHint. Traffic, conversion paths and the pages that carry affiliate clicks.'],
+      ['Google Search Console','analytics','d','AirHint. Which queries bring traffic and which pages to improve.'],
+      ['GrowthBook','analytics','d','AirHint. Running and reading A/B tests on the product.'],
+      ['Looker Studio','analytics','u','Publicis. Campaign reporting dashboards.'],
+      ['Power BI','analytics','b','Beginner.'],
+      ['Brevo','crm','b','AirHint. Building the CRM and email flows from scratch.'],
+      ['Mailchimp','crm','u','Synetech. Email campaigns for a B2B audience.'],
+      ['Salesforce','crm','b','A ten-hour course. I know what it does.'],
+      ['Google Ads','paid','u','AirHint. Search campaigns in English, Spanish and Portuguese.'],
+      ['Google Campaign Manager','paid','u','Publicis. Ad serving and tracking across digital campaigns.'],
+      ['Meta Ads','paid','b','Planned and monitored budgets at Publicis. Not bought myself.'],
+      ['YouScan','research','u','Publicis. Social listening as a digital strategist.'],
+      ['AdReal, Gemius, Kantar, TGI','research','u','Publicis. Audience and market data behind media plans.'],
+      ['SPSS','research','u','UC3M. Statistical analysis for my thesis.'],
+      ['Canva','design','d','Social and presentation work.'],
+      ['Illustrator','design','u','Synetech. Brand assets, logos and icons.'],
+      ['Premiere Pro','design','u','Synetech. Social video editing.'],
+      ['Figma','design','b','Enough to work inside someone else\'s file.'],
+      ['Claude','ai','d','Analysis, drafting, and building every project on this site.'],
+      ['ChatGPT and Perplexity','ai','d','Research and daily use.'],
+      ['Excel','prod','d','Media plans, budgets and the competitor database behind the Instagram relaunch.'],
+      ['PowerPoint','prod','d','Client strategy decks and monthly reports.'],
+      ['Monday.com','prod','u','Publicis. Tasks and team communication.'],
+      ['Jira','prod','u','Publicis. Tracking media planning work.'],
+      ['SAP','prod','u','Publicis. Two years of vendor and client invoicing.'],
+      ['Toggl','prod','d','AirHint. Time tracking.'],
+      ['GitHub','prod','u','Hosting this site and my projects.']
+    ];
+    const CATS = [['all','All'],['analytics','Analytics'],['crm','CRM and email'],['paid','Paid media'],['research','Research'],['design','Design'],['ai','AI'],['prod','Productivity']];
+    const LV = { d:['Use weekly','#85600C','rgba(154,106,6,.12)'], u:['Used on real work','#555B64','rgba(85,91,100,.09)'], b:['Basics','#7C828B','rgba(124,130,139,.11)'] };
+    const q = (this.state && this.state.q) || '';
+    const cat = (this.state && this.state.cat) || 'all';
+    const ql = q.trim().toLowerCase();
+    const shown = T.filter(t => (cat === 'all' || t[1] === cat) && (!ql || (t[0] + ' ' + t[3]).toLowerCase().includes(ql)));
+    const expanded = !!(this.state && this.state.expanded);
+    const filtering = cat !== 'all' || !!ql;
+    const visible = (filtering || expanded) ? shown : shown.slice(0, 9);
+    const tools = visible.map(t => ({ name:t[0], note:t[3], lvl:LV[t[2]][0], lvlStyle:'flex-shrink:0;font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;color:' + LV[t[2]][1] + ';background:' + LV[t[2]][2] }));
+    const cats = CATS.map(c => ({ label:c[1], on: c[0] === cat ? 'true' : 'false', pick: () => this.setState({ cat: c[0] }), style: c[0] === cat ? 'background:#15171A;color:#FFFFFF;border-color:#15171A' : '' }));
+    const countLabel = filtering ? (shown.length ? 'Showing ' + shown.length + ' of ' + T.length + ' tools' : 'No tool matches "' + q + '". Try a category instead.') : '';
+    const words = ['SEO','CRM','CRO','Growth marketing','Creator campaigns','Social media','Media planning','Email','A/B testing','AI search','Statistics','Claude automation'];
+    const sp = ['#3D4654','#E2A520','#3B5058','#7A5B23','#4C3F5E'];
+    const one = words.map((w,i) => ({ label:w, spine:'display:inline-block;width:8px;height:20px;border-radius:2px;background:' + sp[i % 5] }));
+    const tickerItems = one.concat(one);
+    return { books, flats, tools, cats, countLabel, showToggle: !filtering, expanded: expanded ? 'true' : 'false', toggle: () => this.setState({ expanded: !expanded }), toggleLabel: expanded ? 'Show fewer' : 'Show all ' + T.length + ' tools', chev: 'transition:transform .2s;transform:rotate(' + (expanded ? 180 : 0) + 'deg)', q, onQ: (e) => this.setState({ q: e.target.value }), tickerItems };
+  }
+}
+</script>
+</body>
+</html>

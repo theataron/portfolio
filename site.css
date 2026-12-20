@@ -1,0 +1,91 @@
+/* ============================================================
+   New design layer. Loaded after style.css on every page.
+   Light is the default theme; dark keeps the old tokens.
+   ============================================================ */
+
+:root { --body: #C9CCD1; --tb-bg: rgba(11,12,14,.92); --amber: #E2A520; }
+:root[data-theme="light"] { --body: #383D45; --tb-bg: rgba(246,245,242,.94); }
+:root[data-theme="dark"] { --bg-raise: #16181C; --bg-sink: #0F1013; }
+
+html { scroll-padding-top: 76px; }
+body { font-size: 16.5px; line-height: 1.65; }
+a { color: var(--accent); }
+
+.btn-reset { border: 0; cursor: pointer; font: inherit; font-family: Inter, system-ui, sans-serif; line-height: 1.4; }
+
+/* ---------- header ---------- */
+.tb { position: sticky; top: 0; z-index: 20; background: var(--tb-bg); border-bottom: 1px solid var(--line-soft);
+  backdrop-filter: saturate(1.2) blur(8px); -webkit-backdrop-filter: saturate(1.2) blur(8px); }
+.tb-in { max-width: 1200px; margin: 0 auto; padding: 0 40px; min-height: 64px; display: flex; align-items: center; gap: 28px; }
+.tb-name { font-family: Archivo, sans-serif; font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; white-space: nowrap; }
+.tb-nav { display: flex; gap: 24px; flex: 1; font-weight: 500; font-size: 15px; }
+.tb-nav a { color: var(--text); text-decoration: none; }
+.tb-nav a:hover { color: var(--accent); }
+.tb-act { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.tb-theme { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--line);
+  background: transparent; color: var(--text); cursor: pointer; }
+.tb-theme svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tb-theme .icon-moon { fill: currentColor; stroke: none; }
+:root[data-theme="light"] .tb-theme .icon-sun,
+:root[data-theme="dark"] .tb-theme .icon-moon { display: none; }
+.tb-menu { display: none; border: 1px solid var(--line); background: transparent; color: var(--text); border-radius: 8px;
+  padding: 0 14px; height: 40px; font: 600 14px Inter, sans-serif; cursor: pointer; }
+.tb-cta { background: var(--amber); color: #241B06; border: 0; border-radius: 6px; padding: 0 16px; height: 40px;
+  font: 700 14px Inter, sans-serif; cursor: pointer; white-space: nowrap; }
+.tb-cta:hover { background: #F0B429; }
+.tb-theme:focus-visible, .tb-menu:focus-visible, .tb-cta:focus-visible, .chip:focus-visible, .tl-more:focus-visible,
+.btn-reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+@media (max-width: 860px) {
+  .tb-in { padding: 0 20px; gap: 12px; flex-wrap: wrap; }
+  .tb-menu { display: inline-block; }
+  .tb-nav { display: none; order: 5; flex-basis: 100%; flex-direction: column; gap: 0; padding: 4px 0 12px; }
+  .tb-nav.open { display: flex; }
+  .tb-nav a { padding: 12px 0; border-top: 1px solid var(--line-soft); font-size: 16px; }
+  .tb-cta { display: none; }
+}
+
+/* ---------- homepage ---------- */
+.home .page { overflow-x: clip; }
+.home h1, .home h2, .home h3 { color: inherit; }
+.home .chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.tl-search { display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--text-dim); flex: 0 1 320px; }
+.tl-search input { font: 400 16px Inter, sans-serif; padding: 12px 14px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg-raise); color: var(--text); min-height: 44px; box-sizing: border-box; }
+.tl-chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 24px 0 20px; }
+.tl-count { margin: 0 0 12px; font-size: 14px; color: var(--text-mute); min-height: 1px; }
+.tg { list-style: none; margin: 0; padding: 0; }
+.tl { background: var(--bg-raise); border: 1px solid var(--line-soft); border-radius: 8px; padding: 16px 18px; }
+.tl-h { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.tl-n { font-family: Archivo, sans-serif; font-weight: 700; font-size: 16px; }
+.tl p { margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: var(--text-dim); }
+.lv { flex-shrink: 0; font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 999px; }
+.lv-d { color: #85600C; background: rgba(154,106,6,.12); }
+.lv-u { color: var(--text-dim); background: rgba(85,91,100,.09); }
+.lv-b { color: var(--text-mute); background: rgba(124,130,139,.11); }
+:root[data-theme="dark"] .lv-d { color: #F0B429; background: rgba(240,180,41,.12); }
+:root[data-theme="dark"] .lv-u { background: rgba(255,255,255,.06); }
+.tl-more { margin-top: 16px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--text); background: transparent;
+  border-radius: 6px; padding: 10px 16px; font: 600 15px Inter, sans-serif; color: var(--text); cursor: pointer; min-height: 44px; }
+.tl-more svg { transition: transform .2s; }
+.tl-more[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+.logo-tile { aspect-ratio: 3 / 2; background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 8px; display: flex;
+  align-items: center; justify-content: center; gap: 8px; padding: 18px 20px; box-sizing: border-box; }
+.logo-tile img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.logo-tile.nike img { max-width: 46%; }
+.logo-tile.nike span { font: 600 13px Inter, sans-serif; color: #15171A; letter-spacing: .02em; }
+:root[data-theme="dark"] .logo-tile { border-color: transparent; }
+
+/* equal columns for the two projects, stacked on phones */
+.split.even { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+@media (max-width: 860px) { .split.even { grid-template-columns: minmax(0,1fr); } }
+
+/* ---------- case study pages: sidebar gone, header on top ---------- */
+.sidebar, .scrim { display: none !important; }
+main { margin-left: 0 !important; max-width: 1200px; margin: 0 auto !important; padding: 0 40px !important; }
+.section { max-width: 760px; }
+.onward, .pagefoot { max-width: 760px; }
+@media (max-width: 860px) { main { padding: 0 20px !important; } }
+
+@media (prefers-reduced-motion: reduce) { .tl-more svg { transition: none; } }
