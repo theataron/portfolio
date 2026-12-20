@@ -132,7 +132,7 @@ def tile(file, name, extra=""):
 
 
 def ctile(file, name, bg):
-    return f'<div class="logo-tile" style="background:{bg};border-color:{bg}"><img src="assets/logos/{file}" alt="{name}"></div>'
+    return f'<div class="logo-tile" style="background:{bg};border-color:{'transparent' if 'gradient' in bg else bg}"><img src="assets/logos/{file}" alt="{name}"></div>'
 
 
 brands = f'''<section id="brands" class="w" style="padding-bottom:96px">
@@ -142,7 +142,7 @@ brands = f'''<section id="brands" class="w" style="padding-bottom:96px">
 <div>
 <p style="margin:0 0 14px;font-family:Archivo,sans-serif;font-weight:600;font-size:17px">Through Publicis Groupe Hungary</p>
 <div class="g5">
-{ctile("disney-plus-white.png", "Disney+", "#0B1A4A")}
+{ctile("disney-plus-white.png", "Disney+", "radial-gradient(120% 140% at 50% 115%,#1A7FA8 0%,#0E3F7A 38%,#0A1C4E 70%,#050B2A 100%)")}
 {ctile("natgeo-dark.png", "National Geographic", "#111214")}
 {tile("disney-channel.png", "Disney Channel")}
 {tile("diageo.png", "Diageo")}
@@ -152,7 +152,7 @@ brands = f'''<section id="brands" class="w" style="padding-bottom:96px">
 <div>
 <p style="margin:0 0 14px;font-family:Archivo,sans-serif;font-weight:600;font-size:17px">Through Influnter</p>
 <div class="g5">
-{tile("nike.png", "Nike fragrances")}
+{tile("nike-1929.png", "Nike fragrances")}
 {tile("zen.png", "ZEN.COM")}
 {ctile("electrolux-white.png", "Electrolux", "#041E41")}
 {ctile("costa-white.png", "Costa Coffee", "#6D1F37")}
@@ -168,6 +168,10 @@ body = body.replace('<section id="quotes" style="margin-top:0;', '<section id="q
 body = body.replace('<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-bottom:80px">', '<div class="split even" style="margin-bottom:80px">')
 body = body.replace('<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">', '<div class="split even">')
 body = body.replace('font-family:Caprasimo,Georgia,serif;font-size:24px;line-height:1.05', 'font-family:Caprasimo,Georgia,serif;font-size:clamp(15px,4.2vw,24px);line-height:1.05')
+# ---------- closing CTA: availability ----------
+body = rep(body, '<p style="margin:10px 0 0;color:#C9CCD1;max-width:52ch">Monthly growth retainers for small teams with no marketer yet, or a full-time growth role. LinkedIn is where I reply fastest.</p>', '<p style="margin:10px 0 0;color:#C9CCD1;max-width:52ch">I\'m open to a lot of different work: a full-time role, part time, or a project or monthly retainer.</p>\n<dl style="margin:22px 0 0;display:grid;gap:12px;max-width:60ch">\n<div><dt style="font-size:13px;color:#9DA2AB">Looking for</dt><dd style="margin:2px 0 0;color:#F6F5F2">A growth or digital marketing role where I own decisions, not only execution</dd></div>\n<div><dt style="font-size:13px;color:#9DA2AB">Based in</dt><dd style="margin:2px 0 0;color:#F6F5F2">Madrid. Open to hybrid, on-site or remote</dd></div>\n<div><dt style="font-size:13px;color:#9DA2AB">Right to work</dt><dd style="margin:2px 0 0;color:#F6F5F2">Hungarian, EU citizen. No sponsorship needed in Spain</dd></div>\n<div><dt style="font-size:13px;color:#9DA2AB">Languages</dt><dd style="margin:2px 0 0;color:#F6F5F2">English C2, Spanish C1, Hungarian native</dd></div>\n</dl>')
+body = rep(body, "font-family:Caprasimo,Georgia,serif;font-size:clamp(15px,4.2vw,24px);line-height:1.05", "font-family:Archivo,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(15px,4.2vw,24px);line-height:1.05")
+
 # ---------- no shelf ----------
 _i = body.find("What's on my shelf"); _j = body.rfind("<section", 0, _i)
 body = swap(body, body[_j:_j+60], "section", "")

@@ -55,7 +55,6 @@ CONNECT = """<dialog id="connect-panel" class="connect">
     </div>
     <div class="c-block">
       <p class="c-label">Stay in touch</p>
-      <p class="c-note">I am most responsive on LinkedIn.</p>
       <div class="c-actions">
         <a class="btn" href="https://www.linkedin.com/in/aron-arany-toth/" target="_blank" rel="noopener">LinkedIn</a>
       </div>

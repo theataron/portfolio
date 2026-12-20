@@ -155,7 +155,6 @@ DIALOG = f"""<dialog id="connect-panel" class="connect">
 
     <div class="c-block">
       <p class="c-label">Stay in touch</p>
-      <p class="c-note">I am most responsive on LinkedIn.</p>
       <div class="c-actions">
         <a class="btn" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>
       </div>
