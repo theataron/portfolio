@@ -89,3 +89,6 @@ main { margin-left: 0 !important; max-width: 1200px; margin: 0 auto !important; 
 @media (max-width: 860px) { main { padding: 0 20px !important; } }
 
 @media (prefers-reduced-motion: reduce) { .tl-more svg { transition: none; } }
+
+/* portrait sits centred under the text on phones */
+@media (max-width: 860px) { .home .split > div[style*="max-width:360px"] { justify-self: center !important; max-width: 280px !important; } }
