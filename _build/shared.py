@@ -9,9 +9,9 @@ GTAG = """<!-- Google tag (gtag.js) -->
   gtag('config', 'G-M00644Y2WV');
 </script>"""
 
-# Light is the default. A visitor who picked dark keeps it.
+# Dark is the default. A visitor who picked light keeps it.
 THEME_INIT = """<script>
-(function(){var t="light";try{t=localStorage.getItem("theme")||"light";}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+(function(){var t="dark";try{t=localStorage.getItem("theme")||"dark";}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
 </script>"""
 
 FONTS = """<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@ def header(home=False):
 <a class="tb-name" href="{pre or '#top'}">Aron Arany-Toth</a>
 <nav class="tb-nav" id="tb-nav" aria-label="Main">{links}</nav>
 <div class="tb-act">
-<button class="tb-theme" type="button" data-theme-toggle aria-label="Switch to dark mode">{MOON}{SUN}<span class="sr-only theme-label">Dark</span></button>
+<button class="tb-theme" type="button" data-theme-toggle aria-label="Switch to light mode">{MOON}{SUN}<span class="sr-only theme-label">Light</span></button>
 <button class="tb-menu" type="button" data-tb-menu aria-expanded="false" aria-controls="tb-nav">Menu</button>
 <button class="tb-cta" type="button" data-connect>Get in touch</button>
 </div>

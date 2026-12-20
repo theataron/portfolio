@@ -49,9 +49,9 @@ The case study pages still come from `_build/build.py`. After running it, run th
     python3 _build/build.py
     python3 _build/restyle.py
 
-`_build/shared.py` holds the header, the theme switch and the Get in touch panel used by every page. `site.css` is the new design layer on top of `style.css`. Light is the default theme; the switch in the header saves the visitor's choice.
+`_build/shared.py` holds the header, the theme switch and the Get in touch panel used by every page. `site.css` is the new design layer on top of `style.css`. Dark is the default theme; the switch in the header saves the visitor's choice.
 
-Brand logos live in `assets/logos/`. They come from Wikimedia Commons, the ZEN.COM brand kit, the Madame Tussauds site and Simple Icons (Nike). GitHub Pages ignores folders starting with an underscore, so `_build` never gets published.
+Brand logos live in `assets/logos/`. They come from Wikimedia Commons, the ZEN.COM brand kit, the Madame Tussauds site and Aron's own file (Nike fragrances). GitHub Pages ignores folders starting with an underscore, so `_build` never gets published.
 
 ## Publishing to GitHub Pages
 

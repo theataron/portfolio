@@ -128,7 +128,7 @@ body = swap(body, '<section id="tools"', "section", tools)
 
 # ---------- brands ----------
 def tile(file, name, extra=""):
-    return f'<div class="logo-tile"><img src="assets/logos/{file}" alt="{name}" loading="lazy">{extra}</div>'
+    return f'<div class="logo-tile"><img src="assets/logos/{file}" alt="{name}">{extra}</div>'
 
 
 brands = f'''<section id="brands" class="w" style="padding-bottom:96px">
@@ -142,13 +142,13 @@ brands = f'''<section id="brands" class="w" style="padding-bottom:96px">
 {tile("natgeo.png", "National Geographic")}
 {tile("disney-channel.png", "Disney Channel")}
 {tile("diageo.png", "Diageo")}
-{tile("lindt.png", "Lindt & Sprüngli")}
+<div class="logo-tile lindt"><img src="assets/logos/lindt.png" alt="Lindt"></div>
 </div>
 </div>
 <div>
 <p style="margin:0 0 14px;font-family:Archivo,sans-serif;font-weight:600;font-size:17px">Through Influnter</p>
 <div class="g5">
-<div class="logo-tile nike"><img src="assets/logos/nike.svg" alt="Nike Parfums"><span aria-hidden="true">Parfums</span></div>
+{tile("nike.png", "Nike fragrances")}
 {tile("zen.png", "ZEN.COM")}
 {tile("electrolux.png", "Electrolux")}
 {tile("costa.png", "Costa Coffee")}
@@ -168,7 +168,9 @@ body = body.replace('font-family:Caprasimo,Georgia,serif;font-size:24px;line-hei
 body = swap(body, '<section id="articles"', "section", "")
 
 # ---------- copy fixes and links ----------
-body = rep(body, 'Brands include Nike, Costa Coffee', 'Brands include Nike Parfums, Costa Coffee')
+body = body.replace('overflow:hidden;background:#0B0B0D', 'overflow:hidden;background:#2E3192')
+body = body.replace('transform:translateX(-64%) rotate(-9deg);background:#2E3192', 'transform:translateX(-64%) rotate(-9deg);background:#F0B429')
+body = rep(body, 'Brands include Nike, Costa Coffee', 'Brands include Nike fragrances, Costa Coffee')
 links = ["airhint.html", None, "disney.html", "publicis.html", "synetech.html"]
 parts = body.split('<a href="#" style="display:inline-block;margin-top:10px;font-weight:600">Read the case study</a>')
 assert len(parts) == 6
