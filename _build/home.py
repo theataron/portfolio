@@ -131,6 +131,10 @@ def tile(file, name, extra=""):
     return f'<div class="logo-tile"><img src="assets/logos/{file}" alt="{name}">{extra}</div>'
 
 
+def ctile(file, name, bg):
+    return f'<div class="logo-tile" style="background:{bg};border-color:{bg}"><img src="assets/logos/{file}" alt="{name}"></div>'
+
+
 brands = f'''<section id="brands" class="w" style="padding-bottom:96px">
 <h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:40px;letter-spacing:-.025em">Brands I've worked with</h2>
 <p style="margin:8px 0 36px;color:#555B64;max-width:60ch">Grouped by where I worked with them.</p>
@@ -138,11 +142,11 @@ brands = f'''<section id="brands" class="w" style="padding-bottom:96px">
 <div>
 <p style="margin:0 0 14px;font-family:Archivo,sans-serif;font-weight:600;font-size:17px">Through Publicis Groupe Hungary</p>
 <div class="g5">
-{tile("disney-plus.png", "Disney+")}
-{tile("natgeo.png", "National Geographic")}
+{ctile("disney-plus-white.png", "Disney+", "#0B1A4A")}
+{ctile("natgeo-dark.png", "National Geographic", "#111214")}
 {tile("disney-channel.png", "Disney Channel")}
 {tile("diageo.png", "Diageo")}
-<div class="logo-tile lindt"><img src="assets/logos/lindt.png" alt="Lindt"></div>
+{ctile("lindt.png", "Lindt", "#1E2B45")}
 </div>
 </div>
 <div>
@@ -150,10 +154,10 @@ brands = f'''<section id="brands" class="w" style="padding-bottom:96px">
 <div class="g5">
 {tile("nike.png", "Nike fragrances")}
 {tile("zen.png", "ZEN.COM")}
-{tile("electrolux.png", "Electrolux")}
-{tile("costa.png", "Costa Coffee")}
-{tile("tussauds.png", "Madame Tussauds")}
-{tile("chatgpt.png", "ChatGPT")}
+{ctile("electrolux-white.png", "Electrolux", "#041E41")}
+{ctile("costa-white.png", "Costa Coffee", "#6D1F37")}
+{ctile("tussauds-yellow.png", "Madame Tussauds", "#C1121F")}
+{ctile("chatgpt-white.png", "ChatGPT", "#10A37F")}
 </div>
 </div>
 </div>
@@ -164,6 +168,10 @@ body = body.replace('<section id="quotes" style="margin-top:0;', '<section id="q
 body = body.replace('<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-bottom:80px">', '<div class="split even" style="margin-bottom:80px">')
 body = body.replace('<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">', '<div class="split even">')
 body = body.replace('font-family:Caprasimo,Georgia,serif;font-size:24px;line-height:1.05', 'font-family:Caprasimo,Georgia,serif;font-size:clamp(15px,4.2vw,24px);line-height:1.05')
+# ---------- no shelf ----------
+_i = body.find("What's on my shelf"); _j = body.rfind("<section", 0, _i)
+body = swap(body, body[_j:_j+60], "section", "")
+
 # ---------- no articles yet ----------
 body = swap(body, '<section id="articles"', "section", "")
 
