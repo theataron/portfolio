@@ -11,7 +11,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from shared import header, THEME_INIT
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGES = ["airhint", "publicis", "disney", "synetech", "research", "research-booking", "content", "skills", "about"]
+PAGES = ["airhint", "publicis", "disney", "synetech", "research-booking", "content", "skills", "about"]
 
 for name in PAGES:
     p = ROOT / f"{name}.html"
