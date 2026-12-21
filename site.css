@@ -92,3 +92,19 @@ main { margin-left: 0 !important; max-width: 1200px; margin: 0 auto !important; 
 
 /* portrait sits centred under the text on phones */
 @media (max-width: 860px) { .home .split > div[style*="max-width:360px"] { justify-self: center !important; max-width: 280px !important; } }
+
+/* Work with me: examples marquee */
+.wm { flex: 1 1 100%; min-width: 0; max-width: 100%; border-top: 1px solid #2C3036; padding-top: 24px; margin-top: 8px; }
+.wm-label { margin: 0 0 14px; color: #9DA2AB; font-size: 14px; }
+.wm-row { overflow: hidden; max-width: 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.wm-row + .wm-row { margin-top: 10px; }
+.wm-track { list-style: none; margin: 0; padding: 0; display: flex; gap: 10px; width: max-content; animation: wm-scroll 60s linear infinite; }
+.wm-row.rev .wm-track { animation-direction: reverse; animation-duration: 70s; }
+.wm:hover .wm-track { animation-play-state: paused; }
+.wm-track li { flex: none; border: 1px solid #4A4F57; color: #F6F5F2; border-radius: 999px; padding: 7px 16px; font-size: 15px; white-space: nowrap; }
+@keyframes wm-scroll { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
+@media (prefers-reduced-motion: reduce) {
+  .wm-row { -webkit-mask-image: none; mask-image: none; }
+  .wm-track { animation: none; width: auto; flex-wrap: wrap; }
+  .wm-track li[aria-hidden] { display: none; }
+}
