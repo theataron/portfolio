@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M00644Y2WV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-M00644Y2WV');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STREETDARE, the shirt that makes the first step — Aron Arany-Toth</title>
+<meta name="description" content="STREETDARE is a T-shirt with your own QR code on the back. Someone scans it, gets a dare, and you do it together. How I built it with Claude, Supabase and Google login, without writing code.">
+<link rel="canonical" href="https://theataron.github.io/portfolio/streetdare.html">
+<meta property="og:title" content="STREETDARE, the shirt that makes the first step">
+<meta property="og:image" content="https://theataron.github.io/portfolio/assets/streetdare/post-c1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=54c42890">
+<link rel="stylesheet" href="site.css?v=54c42890">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Caprasimo";src:url(assets/fonts/caprasimo.woff2) format("woff2");font-weight:400;font-display:swap}
+main.sd-main{max-width:none!important;padding:0!important;margin:0!important}
+.sd-wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.sd-strip::-webkit-scrollbar{height:8px}.sd-strip::-webkit-scrollbar-thumb{background:#c9c3b8;border-radius:99px}
+@media (max-width:900px){.sd-g3,.sd-g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sd-g2{grid-template-columns:minmax(0,1fr)!important}}
+@media (max-width:600px){.sd-g3,.sd-g4{grid-template-columns:minmax(0,1fr)!important}.sd-h1{font-size:46px!important}.sd-h2{font-size:36px!important}.sd-shirts{height:380px!important}.sd-hero,section,.sd-cta{padding-left:20px!important;padding-right:20px!important}}
+</style>
+<script>
+(function(){var t="dark";try{t=localStorage.getItem("theme")||"dark";}catch(e){}document.documentElement.setAttribute("data-theme",t);})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="tb">
+<div class="tb-in">
+<a class="tb-name" href="index.html">Aron Arany-Toth</a>
+<nav class="tb-nav" id="tb-nav" aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#build">Things I build</a><a href="index.html#tools">Tools</a><a href="index.html#about">About</a></nav>
+<div class="tb-act">
+<button class="tb-theme" type="button" data-theme-toggle aria-label="Switch to light mode"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.3A8.5 8.5 0 0 1 9.7 3.6a8.5 8.5 0 1 0 10.7 10.7Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.4M12 19.2v2.4M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2.4 12h2.4M19.2 12h2.4M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg><span class="sr-only theme-label">Light</span></button>
+<button class="tb-menu" type="button" data-tb-menu aria-expanded="false" aria-controls="tb-nav">Menu</button>
+<button class="tb-cta" type="button" data-connect>Get in touch</button>
+</div>
+</div>
+</header>
+
+<main id="main" class="sd-main">
+<div style="background: #f3f0ea; color: #111; font-family: 'DM Sans', system-ui, sans-serif; font-size: 18px; line-height: 1.6">
+
+<!-- HERO -->
+<div class="sd-hero" style="max-width: 1200px; margin: 0 auto; padding: 56px 40px 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+  <div style="flex: 1 1 480px; min-width: 0">
+    <img src="assets/streetdare/logo.svg" alt="STREETDARE" style="height: 40px; width: auto; display: block">
+    <p style="margin: 36px 0 0; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #e20000">Own project · Madrid · 2026</p>
+    <h1 class="sd-h1" style="margin: 14px 0 0; font-size: 76px; line-height: .98; letter-spacing: -.04em; font-weight: 700">The shirt that makes the <span style="color: #e20000">first step.</span></h1>
+    <p style="margin: 28px 0 0; font-size: 21px; line-height: 1.5; max-width: 30em; color: #333">Most people want to meet someone new on a night out, but nobody wants to be the first to say hi. You see someone, you think about it for a minute, and the moment is gone. I wanted something that takes that first step for you, so I made a shirt that does it.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
+      <a href="https://streetdare.com/p/?s=demo" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 99px; background: #e20000; color: #fff; font-weight: 700; text-decoration: none">Try a dare</a>
+      <a href="https://streetdare.com" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 99px; border: 2px solid #111; color: #111; font-weight: 700; text-decoration: none">streetdare.com</a>
+    </div>
+  </div>
+  <div style="flex: 1 1 440px; min-width: 0; position: relative; height: 560px" class="sd-shirts">
+    <img loading="lazy" src="assets/streetdare/shirt-front.webp" alt="Front of the shirt with a small STREETDARE logo" style="position: absolute; left: 0; top: 40px; width: 52%; transform: rotate(-6deg); filter: drop-shadow(0 18px 28px rgba(0,0,0,.14))">
+    <img loading="lazy" src="assets/streetdare/shirt-back.webp" alt="Back of the shirt: I DARE YOU and a QR code inside a red star" style="position: absolute; right: 0; top: 110px; width: 74%; transform: rotate(4deg); filter: drop-shadow(0 22px 34px rgba(0,0,0,.18))">
+  </div>
+</div>
+
+<!-- WHAT IT IS -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 72px 40px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+  <img loading="lazy" src="assets/streetdare/night-out.jpg" alt="A group of friends laughing together on a night out" style="flex: 1 1 460px; min-width: 0; width: 100%; aspect-ratio: 1400 / 801; object-fit: cover; border-radius: 20px">
+  <div style="flex: 1 1 420px; min-width: 0">
+    <h2 style="margin: 0; font-size: 48px; line-height: 1.02; letter-spacing: -.035em">A T-shirt that says hi for you</h2>
+    <p style="margin: 20px 0 0">STREETDARE is a T-shirt with your own QR code printed on the back. Someone scans it with their phone camera, sees who you are, gets a dare for the two of you, and you do it together, right there. The person scanning doesn't need an app or an account.</p>
+    <p style="margin: 16px 0 0">As far as I know, nobody else does this. QR shirts exist and party dare games exist, but not a shirt linked to your own profile that turns a stranger's curiosity into something you do together.</p>
+  </div>
+</section>
+
+<!-- SCAN FLOW -->
+<section style="background: #111; color: #f3f0ea; padding: 96px 0 104px">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 40px">
+    <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #ff4a4a">How a scan works</p>
+    <h2 class="sd-h2" style="margin: 12px 0 0; font-size: 56px; line-height: 1; letter-spacing: -.04em; max-width: 14em">From stranger to a dare in under a minute</h2>
+    <p style="margin: 20px 0 0; max-width: 40em; color: #cfcac2">The whole game runs in the browser of the person who scanned you. These are the real screens from my own shirt.</p>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 56px" class="sd-g3">
+      <figure style="margin: 0">
+        <img loading="lazy" src="assets/streetdare/phone-scan.webp" alt="Scan screen: You just scanned Aron's shirt, with Aron's photo" style="width: 100%; display: block">
+        <figcaption style="margin-top: 24px"><b style="display: block; font-size: 22px; color: #fff">1. Someone scans your shirt</b><span style="color: #cfcac2; font-size: 16px">Your profile opens with your name and picture, so they see who you are and that you're up for meeting people.</span></figcaption>
+      </figure>
+      <figure style="margin: 0">
+        <img loading="lazy" src="assets/streetdare/phone-spin.webp" alt="Spin screen with a dare card from the Party Deck" style="width: 100%; display: block">
+        <figcaption style="margin-top: 24px"><b style="display: block; font-size: 22px; color: #fff">2. A dare pops up</b><span style="color: #cfcac2; font-size: 16px">They spin the Party Deck and can spin again as many times as they want. Wild mode adds bolder dares.</span></figcaption>
+      </figure>
+      <figure style="margin: 0">
+        <img loading="lazy" src="assets/streetdare/phone-dare.webp" alt="A dare for you two: the card they show to the person in the shirt" style="width: 100%; display: block">
+        <figcaption style="margin-top: 24px"><b style="display: block; font-size: 22px; color: #fff">3. They show you the screen</b><span style="color: #cfcac2; font-size: 16px">Both in? Go. Either of you can say no and spin another, and every card switches between English and Spanish.</span></figcaption>
+      </figure>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; margin-top: 80px">
+      <img loading="lazy" src="assets/streetdare/polaroid-night.webp" alt="Polaroid from a night out: Pictures together" style="flex: 0 1 340px; min-width: 0; width: 340px; max-width: 100%">
+      <div style="flex: 1 1 420px; min-width: 0; display: grid; gap: 28px">
+        <div><b style="display: block; font-size: 22px; color: #fff">4. Seal it</b><span style="color: #cfcac2; font-size: 16px">The person in the shirt confirms it on the other phone with their own secret code, so the dare counts on their profile.</span></div>
+        <div><b style="display: block; font-size: 22px; color: #fff">5. Keep the connection</b><span style="color: #cfcac2; font-size: 16px">Everyone who does a dare with you can leave something: pictures together, their Instagram and a message for tomorrow.</span></div>
+        <div><b style="display: block; font-size: 22px; color: #fff">6. Collect memories</b><span style="color: #cfcac2; font-size: 16px">The pictures, dares and messages from every night out are collected in your own sky of stars.</span></div>
+        <a href="https://streetdare.com/p/?s=demo" style="justify-self: start; display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 99px; background: #e20000; color: #fff; font-weight: 700; text-decoration: none">Try it with the demo shirt</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW I BUILT IT -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 96px 40px 48px">
+  <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #e20000">How I built it</p>
+  <h2 class="sd-h2" style="margin: 12px 0 0; font-size: 56px; line-height: 1; letter-spacing: -.04em; max-width: 15em">A full product, built with Claude, without writing code</h2>
+  <p style="margin: 20px 0 0; max-width: 44em">I don't code. Everything came from working through it with Claude, one screen and one feature at a time. I'm building it from the bottom up: the idea, the product, the website, the database, the brand, the waitlist and the content.</p>
+  <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 44px" class="sd-g4">
+    <div style="background: #fff; border-radius: 18px; padding: 24px"><b style="font-size: 19px">Claude skills</b><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #444">Different skills for different jobs. The taste skill for the website design.</p></div>
+    <div style="background: #fff; border-radius: 18px; padding: 24px"><b style="font-size: 19px">Supabase</b><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #444">The database: profiles, scans, dares and pictures.</p></div>
+    <div style="background: #fff; border-radius: 18px; padding: 24px"><b style="font-size: 19px">Google login</b><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #444">Shirt owners log in with Google. The person scanning never has to.</p></div>
+    <div style="background: #fff; border-radius: 18px; padding: 24px"><b style="font-size: 19px">Admin view</b><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #444">My own dashboard with sign ups, scans, and which dares people do or skip.</p></div>
+    <div style="background: #fff; border-radius: 18px; padding: 24px"><b style="font-size: 19px">GitHub</b><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #444">Where the code lives.</p></div>
+    <div style="background: #fff; border-radius: 18px; padding: 24px"><b style="font-size: 19px">Own domain</b><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #444">I bought streetdare.com myself, so every QR code points to a name I own.</p></div>
+    <div style="background: #fff; border-radius: 18px; padding: 24px"><b style="font-size: 19px">Analytics</b><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #444">Google Analytics, only after visitors say yes, plus a privacy page and terms.</p></div>
+    <div style="background: #e20000; color: #fff; border-radius: 18px; padding: 24px"><b style="font-size: 19px">Design by a friend</b><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5">The logo, the red star with the QR code and the black, white and red look.</p></div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section style="padding: 72px 0 96px">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 40px">
+    <p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #e20000">The social posts</p>
+    <h2 class="sd-h2" style="margin: 12px 0 0; font-size: 56px; line-height: 1; letter-spacing: -.04em; max-width: 15em">One brand, from the shirt to the feed</h2>
+    <p style="margin: 20px 0 0; max-width: 44em">I designed the posts with Claude too, in the same look as the shirt and the site. The <a href="https://www.instagram.com/street.dare/" target="_blank" rel="noopener" style="color:#e20000;font-weight:700">Instagram</a> account is still very new, and the TikTok account is set up but empty for now. The main piece is an eight slide carousel that explains the product step by step with the real scan screens.</p>
+  </div>
+  <div class="sd-strip" style="display: flex; gap: 16px; overflow-x: auto; padding: 40px max(40px, calc((100% - 1120px) / 2)) 16px">
+    <img loading="lazy" src="assets/streetdare/post-c1.jpg" alt="Carousel slide 1: How it works" style="flex: 0 0 270px; width: 270px; height: 360px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-c2.jpg" alt="Carousel slide 2: Someone scans your shirt" style="flex: 0 0 270px; width: 270px; height: 360px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-c3.jpg" alt="Carousel slide 3: A dare pops up" style="flex: 0 0 270px; width: 270px; height: 360px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-c4.jpg" alt="Carousel slide 4: They show you the screen" style="flex: 0 0 270px; width: 270px; height: 360px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-c5.jpg" alt="Carousel slide 5: Seal it with your code" style="flex: 0 0 270px; width: 270px; height: 360px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-c6.jpg" alt="Carousel slide 6: Keep the connection" style="flex: 0 0 270px; width: 270px; height: 360px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-c7.jpg" alt="Carousel slide 7: Collect memories" style="flex: 0 0 270px; width: 270px; height: 360px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-c8.jpg" alt="Carousel slide 8: First shirts are coming soon" style="flex: 0 0 270px; width: 270px; height: 360px; border-radius: 12px; object-fit: cover">
+  </div>
+  <div style="max-width: 1200px; margin: 0 auto; padding: 40px 40px 0">
+    <p style="margin: 0; max-width: 44em">Around it sit a three part series that sums the idea up in three words, Scan, Dare, Connect, and single posts: a quote, Party Deck dare cards that work on their own, and a Founders' edition post that pushes the waitlist.</p>
+  </div>
+  <div class="sd-strip" style="display: flex; gap: 16px; overflow-x: auto; padding: 32px max(40px, calc((100% - 1120px) / 2)) 16px">
+    <img loading="lazy" src="assets/streetdare/post-pin1.jpg" alt="Post: Scan" style="flex: 0 0 210px; width: 210px; height: 280px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-pin2.jpg" alt="Post: Dare" style="flex: 0 0 210px; width: 210px; height: 280px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-pin3.jpg" alt="Post: Connect" style="flex: 0 0 210px; width: 210px; height: 280px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-quote.jpg" alt="Quote post: The people you'd love to meet are already around you" style="flex: 0 0 210px; width: 210px; height: 280px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-pose.jpg" alt="Dare card post: Copy the pose" style="flex: 0 0 210px; width: 210px; height: 280px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-playlist.jpg" alt="Dare card post: Start a playlist together" style="flex: 0 0 210px; width: 210px; height: 280px; border-radius: 12px; object-fit: cover">
+    <img loading="lazy" src="assets/streetdare/post-founders.jpg" alt="Post: Founders' edition" style="flex: 0 0 210px; width: 210px; height: 280px; border-radius: 12px; object-fit: cover">
+  </div>
+</section>
+
+<!-- TODAY + BUSINESS -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 40px 96px; display: flex; flex-wrap: wrap; gap: 56px">
+  <div style="flex: 1 1 480px; min-width: 0">
+    <h2 style="margin: 0; font-size: 44px; line-height: 1.02; letter-spacing: -.035em">What exists today</h2>
+    <div style="display: grid; gap: 0; margin-top: 24px">
+      <div style="padding: 16px 0; border-top: 2px solid #111"><b>The shirt.</b> The first shirt is printed and I wear it.</div>
+      <div style="padding: 16px 0; border-top: 1px solid #c9c3b8"><b>The Party Deck.</b> 111 dares so far. Every scan spins one.</div>
+      <div style="padding: 16px 0; border-top: 1px solid #c9c3b8"><b>Wild mode.</b> Owners add their own dares and pick which ones people get. 18+ dares are marked.</div>
+      <div style="padding: 16px 0; border-top: 1px solid #c9c3b8"><b>Memories.</b> Who scanned you, the dares you did and the pictures you took.</div>
+      <div style="padding: 16px 0; border-top: 1px solid #c9c3b8"><b>Shirtless Pass.</b> A group plays from their phones for 24 hours, no shirt needed. Live now.</div>
+      <div style="padding: 16px 0; border-top: 1px solid #c9c3b8; border-bottom: 1px solid #c9c3b8"><b>Waitlist.</b> The first 100 get the Founders' price and early access.</div>
+    </div>
+  </div>
+  <div style="flex: 1 1 480px; min-width: 0">
+    <h2 style="margin: 0; font-size: 44px; line-height: 1.02; letter-spacing: -.035em">The business</h2>
+    <p style="margin: 24px 0 0">The shirts are made to order, one at a time, and sold directly, so there is no stock to pay for up front. The first 100 buyers get a Founders' price, and I've built a pricing model and a 12 month forecast behind it.</p>
+    <p style="margin: 16px 0 0">The growth loop is built into the product. Every shirt is worn in a crowded place, every scan shows the product to someone new, and that person has just had a good moment because of it. So each shirt can bring in the next buyer.</p>
+    <p style="margin: 28px 0 0; font-family: Caprasimo, Georgia, serif; font-size: 30px; line-height: 1.2; color: #e20000">Scan page, then waitlist, then shirt. The admin view shows me where people drop off.</p>
+  </div>
+</section>
+
+<!-- LESSONS -->
+<section style="background: #e20000; color: #fff; padding: 96px 0">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 40px">
+    <h2 class="sd-h2" style="margin: 0; font-size: 56px; line-height: 1; letter-spacing: -.04em; max-width: 14em">What I'd tell someone starting their own thing</h2>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 56px; margin-top: 56px" class="sd-g2">
+      <div><b style="display: block; font-size: 22px">01 · You don't need to code anymore</b><p style="margin: 8px 0 0">Login, a database and an admin view are now something one person can build with Claude. The hard part moved from building to deciding what to build.</p></div>
+      <div><b style="display: block; font-size: 22px">02 · Start from the moment, not the product</b><p style="margin: 8px 0 0">I didn't start with a shirt. I started with the minute where you want to talk to someone and don't.</p></div>
+      <div><b style="display: block; font-size: 22px">03 · Make the demo one tap away</b><p style="margin: 8px 0 0">Most people will never see the shirt in person, so the demo shirt lets anyone play the full flow on their own phone.</p></div>
+      <div><b style="display: block; font-size: 22px">04 · Take money only when you can deliver</b><p style="margin: 8px 0 0">Made to order and a waitlist let me test demand before paying for a single batch.</p></div>
+      <div><b style="display: block; font-size: 22px">05 · Measure from day one</b><p style="margin: 8px 0 0">The admin view was built with the product, so I see which dares work instead of guessing.</p></div>
+      <div><b style="display: block; font-size: 22px">06 · Own your name</b><p style="margin: 8px 0 0">Buying the domain early means every QR code and every post points to something that stays mine.</p></div>
+      <div><b style="display: block; font-size: 22px">07 · Ask your friends for what they're good at</b><p style="margin: 8px 0 0">The design came from a friend, and it's the reason the brand looks like a brand.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIT + NEXT -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 96px 40px; display: flex; flex-wrap: wrap; gap: 56px">
+  <div style="flex: 1 1 480px; min-width: 0">
+    <h2 style="margin: 0; font-size: 44px; line-height: 1.02; letter-spacing: -.035em">Why it fits me</h2>
+    <p style="margin: 24px 0 0">It's the kind of thing I would want myself. I like meeting new people, I like nights out, and I would rather build an idea than talk about it. It also brings together what I do for work: product, funnels, data and a brand people want to show off.</p>
+  </div>
+  <div style="flex: 1 1 480px; min-width: 0">
+    <h2 style="margin: 0; font-size: 44px; line-height: 1.02; letter-spacing: -.035em">What's next</h2>
+    <ol style="margin: 24px 0 0; padding-left: 24px; display: grid; gap: 10px">
+      <li>Ship the first made-to-order shirts to the waitlist in Madrid and Budapest.</li>
+      <li>Add decks beyond the Party Deck, for festivals, campus and group trips.</li>
+      <li>Use the admin numbers to cut the dares people skip.</li>
+      <li>Track the full funnel from scan to waitlist to purchase, and fix the step that loses the most people.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="sd-cta" style="background: #111; color: #f3f0ea; padding: 88px 40px; text-align: center">
+  <img loading="lazy" src="assets/home/streetdare-logo-white.svg" alt="STREETDARE" style="height: 48px; width: auto; display: inline-block">
+  <p style="margin: 24px auto 0; font-family: Caprasimo, Georgia, serif; font-size: 40px; line-height: 1.15; max-width: 16em">See what a scan feels like. Spin a dare on your own phone.</p>
+  <a href="https://streetdare.com/p/?s=demo" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 32px; margin-top: 32px; border-radius: 99px; background: #e20000; color: #fff; font-weight: 700; text-decoration: none">Try a dare</a>
+  <p style="margin: 40px 0 0; font-size: 14px; color: #a8a29a">Tools: Claude (with the taste skill), Supabase, GitHub, Google sign in, Google Analytics</p>
+</div>
+
+</div>
+
+<div class="sd-wrap">
+<nav class="onward" aria-label="More pages">
+  <p class="onward-label">Want to browse more?</p>
+  <div class="onward-links desk-only">
+    <a href="airhint.html">Growth at AirHint</a>
+    <a href="publicis.html">Instagram rebranding (Publicis)</a>
+    <a href="disney.html">Media planning (Disney)</a>
+  </div>
+  <div class="onward-links mob-only">
+    <a href="index.html">Home</a>
+    <a href="airhint.html">Growth at AirHint</a>
+    <a href="publicis.html">Instagram rebranding (Publicis)</a>
+    <a href="disney.html">Media planning (Disney)</a>
+    <a href="synetech.html">LinkedIn content strategy (Synetech)</a>
+    <a href="research.html">AI and product choice (research)</a>
+    <a href="research-booking.html">Website nudges (research)</a>
+    <a href="content.html">Content</a>
+    <a href="skills.html">Skills and tools</a>
+    <a href="about.html">About</a>
+  </div>
+</nav>
+<footer class="pagefoot">
+  <button class="foot-connect btn primary" type="button" data-connect>Connect</button>
+</footer>
+</div>
+</main>
+
+<dialog id="connect-panel" class="connect">
+  <div class="connect-inner">
+    <button class="connect-close" type="button" data-connect-close aria-label="Close">&times;</button>
+    <h2 class="connect-title">Connect</h2>
+
+    <div class="c-block">
+      <p class="c-label">Email</p>
+      <p class="c-val">aranytotharon@gmail.com</p>
+      <div class="c-actions">
+        <a class="btn primary" href="mailto:aranytotharon@gmail.com">Compose an email</a>
+        <button class="btn" type="button" data-copy="aranytotharon@gmail.com">Copy address</button>
+      </div>
+    </div>
+
+    <div class="c-block">
+      <p class="c-label">Stay in touch</p>
+      <div class="c-actions">
+        <a class="btn" href="https://www.linkedin.com/in/aron-arany-toth/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="c-block">
+      <p class="c-label">CV</p>
+      <div class="c-actions">
+        <a class="btn" href="assets/cv.pdf">Download as PDF</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
