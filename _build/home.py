@@ -211,7 +211,10 @@ body = out
 body = re.sub(r'<p style="margin:16px 0 0;color:#383D45"><b style="color:#9A6A06">\[N\] people</b> on the waitlist\.</p>\n', '', body)
 body = rep(body, '<b style="color:#9A6A06">[N] daily players</b>.', '<b style="color:#9A6A06">1,500+ games</b> played so far.')
 body = rep(body, '<a href="#" style="display:inline-block;margin-top:12px;font-weight:600">Read the build log</a>',
-           '<a href="https://streetdare.com" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-weight:600">See streetdare.com</a>')
+           '<a href="streetdare.html" style="display:inline-block;margin-top:12px;margin-right:20px;font-weight:600">Read how I built it</a><a href="https://streetdare.com" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-weight:600">See streetdare.com</a>')
+_sd = '<div role="img" aria-label="STREETDARE: the logo'
+_i = body.index(_sd); _j = body.index('</div>\n<div>', _i)
+body = body[:_i] + '<a href="streetdare.html" aria-label="Read how I built STREETDARE" style="display:block;text-decoration:none">' + body[_i:_j] + '</div></a>' + body[_j+6:]
 body = rep(body, '<a href="#" style="display:inline-block;margin-top:12px;font-weight:600">How I built it</a>',
            '<a href="https://rokonszavak.hu" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;font-weight:600">Play today\'s puzzle</a>')
 body = rep(body, '<td style="color:#555B64">[Month] 2026</td>', '<td style="color:#555B64">2026</td>')
