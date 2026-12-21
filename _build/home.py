@@ -5,6 +5,7 @@ Builds index.html from the design files in _build/design/
 
 Run:  python3 _build/home.py
 """
+import hashlib as _hl
 import html, json, pathlib, re, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -51,6 +52,8 @@ def rep(s, old, new, n=1):
     assert s.count(old) == n, (old[:80], s.count(old))
     return s.replace(old, new)
 
+
+CSSV = _hl.md5(open("site.css","rb").read()).hexdigest()[:8]
 
 # ---------- header ----------
 body = swap(body, "<header", "header", header(home=True))
@@ -305,8 +308,8 @@ head = f"""<!DOCTYPE html>
 <meta property="og:image" content="{SITE}assets/aron.jpg">
 <meta name="twitter:card" content="summary">
 {FONTS}
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="style.css?v={CSSV}">
+<link rel="stylesheet" href="site.css?v={CSSV}">
 <style>
 @font-face{{font-family:"Caprasimo";src:url(assets/fonts/caprasimo.woff2) format("woff2");font-weight:400;font-display:swap}}
 {css_design}</style>
