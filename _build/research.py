@@ -18,8 +18,8 @@ main.rs section{max-width:none!important;margin:0!important;padding-left:0!impor
 .rs-h1{margin:0;font:800 clamp(40px,5vw,64px)/1.02 Archivo,sans-serif;letter-spacing:-.035em;color:var(--text)}
 .rs-lede{margin:24px 0 0;font-size:19px;line-height:1.6;color:var(--body);max-width:36em}
 .rs-card{background:#15171A;color:#F6F5F2;border-radius:12px;padding:30px 30px 26px;box-shadow:0 30px 60px -40px rgba(0,0,0,.8)}
-.rs-ask{display:inline-block;background:#2A2E35;border-radius:14px 14px 14px 4px;padding:10px 14px;font-size:15px;color:#E4E1D8}
-.rs-ans{display:block;width:max-content;margin:8px 0 26px auto;background:#E2A520;color:#241B06;border-radius:14px 14px 4px 14px;padding:10px 14px;font-size:15px;font-weight:600}
+.rs-ask{display:block;width:max-content;max-width:100%;margin-left:auto;background:#2A2E35;border-radius:14px 14px 4px 14px;padding:10px 14px;font-size:15px;color:#E4E1D8}
+.rs-ans{display:block;width:max-content;margin:8px auto 26px 0;background:#E2A520;color:#241B06;border-radius:14px 14px 14px 4px;padding:10px 14px;font-size:15px;font-weight:600}
 .rs-bar{margin-top:16px}
 .rs-bar p{margin:0 0 6px;display:flex;justify-content:space-between;font-size:14px;color:#C9CCD1}
 .rs-bar p b{font:800 26px/1 Archivo,sans-serif;color:#F6F5F2}
